@@ -79,3 +79,6 @@ public void exampleTwo(int amount, String type){
   }
  }
 ```
+[DRY Code Solutions](https://github.com/TStream/bad-code/wiki/DRY-Code-Solutions)
+
+[[DRY Code Solutions]]
