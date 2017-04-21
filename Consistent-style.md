@@ -56,5 +56,5 @@ public void foo()
 
 * if you are starting a project form scratch pick a style and stick with it
 * if you are working with others, agree on a style and stick with it
-* if you are working on someone else’s code, stay with there style
+* if you are working on someone else’s code, stick with their style
 * No best style. Just be consistent.
