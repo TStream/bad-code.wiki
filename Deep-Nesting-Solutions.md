@@ -11,7 +11,7 @@ public boolean do_stuff() {
 
 Deep Nesting Example 2 Solution:
 ```java
-public boolean do_stuff() {
+public int do_stuff() {
     if (this_thing && and_this && also_this && aswell_this) {
         return 1
     }
