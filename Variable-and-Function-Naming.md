@@ -5,3 +5,28 @@
     * common letters used for some of these temp variables are:
         * i,j = loop index, 
 		k = keys, v = values
+
+Example of for loop variables
+```java
+for (var i = 0; i <= array.length ; i++) {
+   for (var j = 0; j <=0 second_array.length; j++){
+       compare(array[i],second_array[j])
+   }
+}
+```
+
+Example of map variables
+```java
+Map fruits = new HashMap();
+// Add some fruits.
+fruits.put("apple", 5);
+fruits.put("banana", 3);
+fruits.put("kiwi", 4);
+fruits.put("orange", 10);
+
+// Iterate over all fruits.
+for(String k: fruits.keySet()){
+   v = fruits.get(k)
+   System.out.println(k + " - " + v)
+}
+```
