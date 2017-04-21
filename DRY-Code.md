@@ -1,5 +1,9 @@
 DRY stands for Don't Repeat Yourself and is a principal in computer science aimed at reducing repetition of information/code.
 
+* the same chonk of code should not be repeated over and over again.
+* if there is repetition in your code, the repeated code can most likely be put into a separate function that can the called where ever needed
+
+
 Repeated Code Example 1:
 
 ```java
